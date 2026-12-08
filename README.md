@@ -42,11 +42,15 @@ React, TypeScript, Express and Firebase.
   <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,react,tailwind,html,css,nodejs,express,postgres,mongodb,firebase,docker,git,linux&perline=8" alt="Python, FastAPI, TypeScript, JavaScript, React, Tailwind CSS, HTML, CSS, Node.js, Express, PostgreSQL, MongoDB, Firebase, Docker, Git, Linux"/>
 </p>
 
-### Languages I speak
+### Outside of code
 
-Arabic is my first language, and my English and Turkish are both at C1 level, so I can work
-comfortably in Arabic, English or Turkish teams. In my free time
-I also teach English.
+Arabic is my first language, and my English and Turkish are both at C1 level. I've put that to use:
+in 2024 I worked as an interpreter and liaison at the Consulate General of Sudan in Istanbul,
+translating between Arabic and Turkish for visitors, diplomats and their Turkish counterparts. Before that
+I worked at the reception desk of a hospital in Khartoum, and in Erzincan I volunteer with the
+DAMLA organisation. In my free time I teach English.
+
+I also design with Photoshop, Illustrator and InDesign.
 
 <details>
 <summary><b>GitHub stats</b></summary>
