@@ -1,18 +1,16 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,100:1b4965&height=180&section=header&text=Ahmed%20Mutaz&fontSize=52&fontColor=e0f2fe&desc=Computer%20Engineering%20student%20%C2%B7%20full-stack%20developer&descAlignY=72&descSize=17" width="100%" alt="Ahmed Mutaz, Computer Engineering student and full-stack developer"/>
 
-### Hi, I'm Ahmed 👋
+### Hi, I'm Ahmed
 
 I'm a third-year Computer Engineering student at Erzincan Binali Yıldırım University in Türkiye,
-graduating in 2028.
-I build full-stack web apps, and the projects I enjoy most are the ones where software touches
-something real: a sensor sending readings every second, a dashboard that has to stay live,
-or a small app that makes life easier for people around me.
+graduating in 2028. I build full-stack web apps, and I like the ones that deal with something
+physical, like sensors that send a reading every second to a dashboard that has to stay live.
 
-I care about code that is easy to change later. In practice that means typed APIs, clear layers,
-and tests that fail for a reason. Recently I've also been building features on top of AI models.
+I want code I can still change a year later, so I keep the layers separate, type-check everything
+and let CI fail when coverage drops. Lately I've been using Gemini in my projects too.
 
-**Open to:** internships (summer or compulsory *staj*), part-time and freelance work while I study,
-and a junior full-stack role after graduation. Remote, or on-site in Türkiye.
+I'm looking for an internship (summer or compulsory *staj*), part-time or freelance work while
+I study, and a junior full-stack job after I graduate. Remote or on-site in Türkiye both work for me.
 
 <a href="https://www.linkedin.com/in/ahmed-mutaz-268879182/"><img src="https://img.shields.io/badge/LinkedIn-Ahmed_Mutaz-0d1b2a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="Ahmed Mutaz on LinkedIn"/></a>
 <a href="mailto:ahmedmutaz612@gmail.com"><img src="https://img.shields.io/badge/Email_me-ahmedmutaz612%40gmail.com-0d1b2a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email me at ahmedmutaz612@gmail.com"/></a>
@@ -34,9 +32,9 @@ React, TypeScript, Express and Firebase.
 
 | | |
 |---|---|
-| **Most of my time** | Python (FastAPI), TypeScript, React, PostgreSQL |
-| **Used in projects** | Node.js, Express, MongoDB, Firebase, Tailwind CSS, Docker, GitHub Actions, MQTT, Capacitor |
-| **Learning now** | Next.js, Go, AWS with Terraform |
+| Most of my time | Python (FastAPI), TypeScript, React, PostgreSQL |
+| Used in projects | Node.js, Express, MongoDB, Firebase, Tailwind CSS, Docker, GitHub Actions, MQTT, Capacitor |
+| Learning now | Next.js, Go, AWS with Terraform |
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,react,tailwind,html,css,nodejs,express,postgres,mongodb,firebase,docker,git,linux&perline=8" alt="Python, FastAPI, TypeScript, JavaScript, React, Tailwind CSS, HTML, CSS, Node.js, Express, PostgreSQL, MongoDB, Firebase, Docker, Git, Linux"/>
@@ -44,11 +42,11 @@ React, TypeScript, Express and Firebase.
 
 ### Outside of code
 
-Arabic is my first language, and my English and Turkish are both at C1 level. I've put that to use:
-in 2024 I worked as an interpreter and liaison at the Consulate General of Sudan in Istanbul,
-translating between Arabic and Turkish for visitors, diplomats and their Turkish counterparts. Before that
-I worked at the reception desk of a hospital in Khartoum, and in Erzincan I volunteer with the
-DAMLA organisation. In my free time I teach English.
+Arabic is my first language, and my English and Turkish are at C1. From July to October 2024 I worked at
+the Consulate General of Sudan in Istanbul during its passport renewal period, interpreting between
+Arabic and Turkish for visitors and diplomats. The Consul General later wrote me a letter of
+recommendation. In early 2021 I worked at a hospital reception desk in Khartoum,
+and in 2023 I volunteered with the DAMLA organisation in Erzincan. I also teach English in my free time.
 
 I also design with Photoshop, Illustrator and InDesign.
 
