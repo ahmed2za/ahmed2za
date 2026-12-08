@@ -2,7 +2,8 @@
 
 ### Hi, I'm Ahmed 👋
 
-I'm a third-year Computer Engineering student at Erzincan Binali Yıldırım University in Türkiye.
+I'm a third-year Computer Engineering student at Erzincan Binali Yıldırım University in Türkiye,
+graduating in 2028.
 I build full-stack web apps, and the projects I enjoy most are the ones where software touches
 something real: a sensor sending readings every second, a dashboard that has to stay live,
 or a small app that makes life easier for people around me.
@@ -13,6 +14,7 @@ and tests that fail for a reason. Recently I've also been building features on t
 **Open to:** internships (summer or compulsory *staj*), part-time and freelance work while I study,
 and a junior full-stack role after graduation. Remote, or on-site in Türkiye.
 
+<a href="https://www.linkedin.com/in/ahmed-mutaz-268879182/"><img src="https://img.shields.io/badge/LinkedIn-Ahmed_Mutaz-0d1b2a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="Ahmed Mutaz on LinkedIn"/></a>
 <a href="mailto:ahmedmutaz612@gmail.com"><img src="https://img.shields.io/badge/Email_me-ahmedmutaz612%40gmail.com-0d1b2a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email me at ahmedmutaz612@gmail.com"/></a>
 
 ### Things I've built
@@ -42,8 +44,9 @@ React, TypeScript, Express and Firebase.
 
 ### Languages I speak
 
-Arabic is my first language. I also speak English and Turkish, so I'm comfortable working
-in Arabic, English or Turkish teams.
+Arabic is my first language, and my English and Turkish are both at C1 level, so I can work
+comfortably in Arabic, English or Turkish teams. In my free time
+I also teach English.
 
 <details>
 <summary><b>GitHub stats</b></summary>
