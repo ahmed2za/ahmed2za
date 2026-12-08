@@ -12,7 +12,7 @@ and let CI fail when coverage drops. Lately I've been using Gemini in my project
 I'm looking for an internship (summer or compulsory *staj*), part-time or freelance work while
 I study, and a junior full-stack job after I graduate. Remote or on-site in Türkiye both work for me.
 
-<a href="https://www.linkedin.com/in/ahmed-mutaz-268879182/"><img src="https://img.shields.io/badge/LinkedIn-Ahmed_Mutaz-0d1b2a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="Ahmed Mutaz on LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/ahmedmutaz/"><img src="https://img.shields.io/badge/LinkedIn-Ahmed_Mutaz-0d1b2a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="Ahmed Mutaz on LinkedIn"/></a>
 <a href="mailto:ahmedmutaz612@gmail.com"><img src="https://img.shields.io/badge/Email_me-ahmedmutaz612%40gmail.com-0d1b2a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email me at ahmedmutaz612@gmail.com"/></a>
 
 ### Things I've built
