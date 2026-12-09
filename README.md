@@ -14,6 +14,8 @@ I study, and a junior full-stack job after I graduate. Remote or on-site in Tür
 
 <a href="https://www.linkedin.com/in/ahmedmutaz/"><img src="https://img.shields.io/badge/LinkedIn-Ahmed_Mutaz-0d1b2a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="Ahmed Mutaz on LinkedIn"/></a>
 <a href="mailto:ahmedmutaz612@gmail.com"><img src="https://img.shields.io/badge/Email_me-ahmedmutaz612%40gmail.com-0d1b2a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email me at ahmedmutaz612@gmail.com"/></a>
+<a href="cv/Ahmed_Mutaz_CV_EN.pdf"><img src="https://img.shields.io/badge/CV-English-0d1b2a?style=for-the-badge&logo=readdotcv&logoColor=38bdf8" alt="Download my CV in English"/></a>
+<a href="cv/Ahmed_Mutaz_CV_TR.pdf"><img src="https://img.shields.io/badge/CV-T%C3%BCrk%C3%A7e-0d1b2a?style=for-the-badge&logo=readdotcv&logoColor=38bdf8" alt="Türkçe CV indir"/></a>
 
 ### Things I've built
 
