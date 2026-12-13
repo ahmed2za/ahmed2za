@@ -47,8 +47,9 @@ React, TypeScript, Express and Firebase.
 Arabic is my first language, and my English and Turkish are at C1. From July to October 2024 I worked at
 the Consulate General of Sudan in Istanbul during its passport renewal period, interpreting between
 Arabic and Turkish for visitors and diplomats. The Consul General later wrote me a letter of
-recommendation. In early 2021 I worked at a hospital reception desk in Khartoum,
-and in 2023 I volunteered with the DAMLA organisation in Erzincan. I also teach English in my free time.
+recommendation. From 2018 to 2021 I was at the IHH office in Khartoum, first as a volunteer
+receptionist and then on staff, interpreting between Arabic and English for the Turkish team and
+writing their letters to Sudanese authorities. In 2023 I volunteered with the DAMLA organisation in Erzincan. I also teach English in my free time.
 
 I also design with Photoshop, Illustrator and InDesign.
 
